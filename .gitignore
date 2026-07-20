@@ -1,0 +1,12 @@
+.hf_cache/
+.venv/
+.env
+.env.*
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+results/**
+!results/.gitkeep
+presentation/qa/
+presentation/generate_presentation.mjs
+*.inspect.ndjson

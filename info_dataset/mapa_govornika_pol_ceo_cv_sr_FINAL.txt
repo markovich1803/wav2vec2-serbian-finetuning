@@ -1,0 +1,224 @@
+﻿FINALNA mapa govornika na pol - Common Voice sr 26.0
+
+VAZNO: govornik se odredjuje preko kolone client_id u TSV fajlovima. Naziv MP3 klipa nije oznaka govornika.
+Korišćeni fajlovi za ceo skup klipova: sr\validated.tsv + sr\invalidated.tsv + sr\other.tsv
+Pol je uzet iz originalnog dataseta kada postoji male_masculine/female_feminine; inače iz ručnih oznaka u govornici_jednostavno.txt i preostali_neoznaceni_govornici.txt.
+Govornici oznaceni kao no_audio nisu obrisani iz originalnog foldera, nego su oznaceni KORISTITI=no za kasnije filtriranje.
+
+PROVERA CELOG ORIGINALNOG SKUPA
+TSV klipova ukupno: 14069
+MP3 fajlova u sr\clips: 14069
+Zbir klipova po govornicima u ovom dokumentu: 14069
+Broj govornika u ovom dokumentu: 185
+MP3 imena koja se vezuju za više client_id vrednosti: 0
+Poklapanje TSV zbir == MP3 broj: DA
+Poklapanje zbir po govornicima == MP3 broj: DA
+
+IZBACITI ZBOG NEMA ZVUKA
+Govornika za izbacivanje: 2
+Klipova za izbacivanje: 256
+no_audio | klipova=251 | client_id=d1b6dfc74a44dd43a49083d4c7bdb905065a85a6252ffa93f7e3dd9524950932294b24adef1f6fcd89b346960e56a0efae68a392358fbc968531823129d7f682
+no_audio | klipova=5 | client_id=ea657e7a534c7a7a5ebf66716e79d335bf927631ce7d48e52fbc5756a526535de377cb0fdb8765c670dd97be827018cbbb8ffb38e13355bfff0d78b6420ae531
+
+CIST SKUP NAKON IZBACIVANJA no_audio GOVORNIKA
+Govornika: 183
+Klipova: 13813
+Unknown govornika posle ručnog označavanja: 0
+
+SAZETAK PO POLU - ORIGINAL SA no_audio
+female: govornika=39, klipova=2448
+male: govornika=144, klipova=11365
+no_audio: govornika=2, klipova=256
+
+SAZETAK PO POLU - CIST SKUP ZA KORISCENJE
+female: govornika=39, klipova=2448
+male: govornika=144, klipova=11365
+
+FORMAT
+RBR | POL | KORISTITI | IZVOR | UKUPNO_KLIPOVA | VALIDATED | INVALIDATED | OTHER | CLIENT_ID | NAPOMENA
+
+001 | male | yes | manual_listening | 3241 | 165 | 2 | 3074 | 6c24b4121862c2d34414d977ecf9134d1182f7bc686b05b5c6f0d2a2cd1a2d85399d3aeea0bc1349ce3b49b66d218f87582d82dbf7008fc2234d8b40f6599d95 | 
+002 | male | yes | manual_listening | 1264 | 143 | 2 | 1119 | 813b57bea1e71b591da730e86bb13428d88ac78655d06b1271c2ec1fe6035fad0307c2ea771584330cf5c3b4a77367bad1b1c3423d13c1cb1819cd80e882bbf6 | 
+003 | female | yes | declared_female_feminine | 1041 | 1026 | 5 | 10 | c20cb0c0edb9cd9c40b412766f5b5d9a615df054ef83c7e998ab1c7cda8439b2565e7c784a0c81bf0eb074ee766f909ff38e1389881809fcac8373069a1a0f58 | 
+004 | male | yes | declared_male_masculine | 649 | 623 | 5 | 21 | e5e878317f52e7681b0132a2322e0ff8a495e188484ff22bb3cd3dc4c5654235147d8de4d00a529d4206c3908608c95ec3b1f0719bf31725b3a3fa3ead3c9903 | 
+005 | male | yes | declared_male_masculine | 552 | 304 | 13 | 235 | da400141d8070c4c2118c8f9d12545363fde0b2ee20bcd278f095f21939878a8ab884e4be8210be6741e0508f713bdc91bd016c162516481a3731f73c19200a1 | 
+006 | male | yes | declared_male_masculine | 523 | 519 | 4 | 0 | a32c3cce3ad76c8087dbc4b6f8550c60448dd97189d6b0a7feb15ca6ca0108523258f12f68be15f44aa58fea58dac1ab9793f6e63dad7e9842308e2f7a230327 | 
+007 | male | yes | declared_male_masculine | 332 | 328 | 4 | 0 | cf794424e39ff6c1d973e815ab6d87e636b9cd679f883a740b88ee0d387ca55a37db69d600e9b8ed33e2bf8bdc0ebf9b1bf6190bcf1e052116fad6f655947897 | 
+008 | male | yes | declared_male_masculine | 329 | 324 | 0 | 5 | 6326d75ad3d2ea52223dc170be1744efabe5f83e18571413d84a4a7fcd4b632895e458656b35435e0ca03d9deb770729f75cc647cac817b1797d5295715aaa54 | 
+009 | male | yes | declared_male_masculine | 312 | 306 | 6 | 0 | 193a4bf0eec6953f743a97e40ecdcd7a086c140eb75852ed418a52b3dc89fdea30ed9be3f0240c98613416cc2e892e33111d4c84fcd0c2a8ea7c4975d6c001a3 | 
+010 | male | yes | manual_listening | 306 | 291 | 9 | 6 | b567185fcad311105e9b65bde27bdec6ce704b688ff26d825291213365cf8e3f9155c3379c0b98422c29544a02036084bba2b39a4febd81d589392220033949f | 
+011 | male | yes | manual_listening | 289 | 70 | 4 | 215 | 4d9ffe48ab002c5e8865fab40c6667b138b9ae0239a43f69748bbb4709b07187a78a15ad77a9f7c0c728e1bc870f77019cfb0f32619db2949eba176d7b46be80 | 
+012 | female | yes | declared_female_feminine | 274 | 268 | 3 | 3 | 8ac818c75bdfe32558921ff326d014bd33793d73411f15f3b26275036985b705c7b264622e724752fc35a6ae6d4eaec87bc67e126c936761d16d2ea6c9c0b980 | 
+013 | female | yes | declared_female_feminine | 254 | 252 | 2 | 0 | 2c95991e6e950a8e1eabd7ac769dacddb25e38fd33b321d594c216dc15961029a817854852209a841223d389c5cc2735c0c05ebbace7af3721b21ea1a9e751a5 | 
+014 | male | yes | manual_listening | 253 | 13 | 1 | 239 | 93f98447f1f2d65a6275e3d4a3b9600ada3a6710258e97aea206aebebf3302eca6b837d40ad1dc6e8ee22337acb02c8a93fca038d2be339d201690a8dce9a212 | 
+015 | no_audio | no | manual_no_audio | 251 | 0 | 244 | 7 | d1b6dfc74a44dd43a49083d4c7bdb905065a85a6252ffa93f7e3dd9524950932294b24adef1f6fcd89b346960e56a0efae68a392358fbc968531823129d7f682 | izbaciti: korisnik oznacio da se zvuk ne cuje
+016 | male | yes | manual_listening | 242 | 195 | 1 | 46 | 0bf66c609d820b90d03561a1ea0af21be5d95c9c436cf022f7be6c87dff4e0b5cdaa39530825fdbe4b9c3cb9b675ced621592129190f7fa2e9b59b6103e99876 | 
+017 | male | yes | declared_male_masculine | 237 | 229 | 7 | 1 | 8871c9cc7b2845c3c9ada3fdcbe4570d946355312046c894c0c6f670d208fae86b5f1d5e60b633d0775a00f9eca4a3a58459d17e0e88287831f94082f6b4d543 | 
+018 | male | yes | declared_male_masculine | 209 | 209 | 0 | 0 | 9c582d49cc0cb325c833c9ba5da05adbfbb40aa91ba85fc2fed50795f23015351680d4c6a39eed36fcfdd1bb64986175b50f6a43415bd8e80d33c9aa81dabd61 | 
+019 | male | yes | declared_male_masculine | 204 | 191 | 2 | 11 | bb4111f7660e48b3d6fcb5fbeb3a207cce8660dfd5654c9a2d4a340f6da39286585d749a38a908139c7cda61fa50e26038aeaf52c1443f6eeff4883ef9656d4e | 
+020 | female | yes | declared_female_feminine | 178 | 169 | 0 | 9 | 31c6fe9cc896b671c7592f9501593b136abcd9114916312a413f1dddc8f8b25619cba7a22ea388087ab1105505aedaf55c9938c8d334c09db402ad5e236b46a8 | 
+021 | male | yes | manual_listening | 162 | 155 | 7 | 0 | e762c4800c2fd01c465aa2567f247bb59050ea5ec1a873610a14b9d23dea5bbcc7b8de18a7e9fe1cc57c8d26fd7b1e4fef79504c8ec202d9e6489f2a6d688dc6 | 
+022 | male | yes | declared_male_masculine | 158 | 156 | 2 | 0 | ac98532be7970319232b0a06280637927080db4c6d3473c5554702e3980a1cd08b520c394ed812a31dc4340f000a715390cd6267e47c51736b70176c35689663 | 
+023 | male | yes | declared_male_masculine | 154 | 154 | 0 | 0 | 3577ddeb4d06305aa17fefe51e645dab7d41107aeff2c6d68e07898f4d596cb2a730b833ced2095ed4005f55a75cd97b8740e60aee607fbf823f15252eb5b2aa | 
+024 | female | yes | manual_listening | 150 | 146 | 4 | 0 | 4ad3d9184f039ff4d6070ed74e23707ae802e7a5ad545f74b91cdedd52f198f63dfbab0fd11a3635cb126b08a67e1ee5b16578506b3b85cb6651eb7e52ae4d69 | 
+025 | male | yes | declared_male_masculine | 149 | 147 | 2 | 0 | 283266120187a0a66c0e291b7a1ee009457231a129d7e85d741430c3326919091942a94f728e3bd4d67a327c997eaf9ffb9813a766c8f98a3c4925382148ff16 | 
+026 | male | yes | declared_male_masculine | 109 | 107 | 2 | 0 | be8d6455cef8c83ae3fb1e7bab2253c7f69f6408228ae04f2769984a73cea48422283886087b3f405d90c2c2f250f4dadf7504295bda1e8c33d5545d66a365d4 | 
+027 | female | yes | declared_female_feminine | 105 | 88 | 3 | 14 | 5a57078ac25720b998da457cfc23c1f49f91e68f325ea1b4131eab9e718e1f31ccf249870b59efa3f350d89f5284119ed1b45265eb9a9926b1fb23875f6eadc0 | 
+028 | male | yes | declared_male_masculine | 104 | 102 | 2 | 0 | 23930344397049b5a06d8ab16c2553d67d0d5e4e6e9bba03611ca91f4d32f9f96068b66b8e4eaf46784351f80abd1d5257409fbcbd2c67983a2f2eddd0250e5a | 
+029 | male | yes | declared_male_masculine | 100 | 95 | 5 | 0 | 565cf28a03244af716a5775eed639b1d6076e43b8c958b2bef050a2c45c292b9c8bebb19ef452216fa1a9be78e33b6d3e768cdb418e53bd59cfa4643e5903618 | 
+030 | male | yes | declared_male_masculine | 95 | 95 | 0 | 0 | d209a28bed105a771ac78e1fee96e98b33f42ca72b59740cc3dcb45e700ae242b815b79dc3d1e49bd7ba31d2cc5b072b12a97b7fc68bca29be04a581288b9124 | 
+031 | female | yes | declared_female_feminine | 89 | 85 | 3 | 1 | 796fe133361fb0e112532e9fcf62cab25f042a1b573801e85e4d2393f93421148b07e11104330afc6423efe991e4f1461b3be1594c53c095d2c17624c964bca4 | 
+032 | male | yes | declared_male_masculine | 74 | 74 | 0 | 0 | c8494a6c04115be301c6cfccdf330539cb98e88709dc7c9cecb7f640d24e40c803eb593e6a5f1c610b496cc3d4f379a8392733bb9c7b572254d82c264e88af76 | 
+033 | male | yes | manual_listening | 60 | 0 | 0 | 60 | 9e8aa775ea4aa19d640683935671a849d5193c9f2c1e70704fa58d0e22136e23bf1fa44bdeac410a17ba4b81117efe540ba712055a655a9c9ff050375445ab99 | 
+034 | female | yes | declared_female_feminine | 60 | 57 | 3 | 0 | ad5086e7b8a525e998c3ac63af1d74ad9755ac3f34f966b2282ce2fce7799954dbe9057543012cfac941a4a152e9678bec94acaad25475d83c513dc9c75cdd5a | 
+035 | male | yes | manual_listening | 45 | 45 | 0 | 0 | 78417133a1e6b9b8570427e05778b0e5d9ad4470df9e361f9b0bffce907b0811b98471c4b830da909222ab0b327b55a2306d7b338ef3d6e56c88402cabc4e412 | 
+036 | male | yes | declared_male_masculine | 45 | 42 | 3 | 0 | 85a4867cf8cc6e4c308529b5016629b89687db6f0da47c01f101936308e2e804357eec1882c663d3148ce585cb8ecb5979520ead8090088b1b34b609f28cfe9c | 
+037 | male | yes | declared_male_masculine | 35 | 35 | 0 | 0 | 2dcdd951b13fe0d5781c1c743ac38d3202893e8bc7a1e9148cd6f219707f52f41b3bf709befd0ea8684fd243dbdc6c5f8a58e50e81fff2fdf4d90f8103f1d2ae | 
+038 | male | yes | declared_male_masculine | 35 | 32 | 3 | 0 | de708348f98def38bd2ec9a90a86ce3cdd7699061073dac41528c28dd524f8166b5f2de3875cee049026a05dd4b2a1cd899aec2cb939b73a0cdd48b7839876ce | 
+039 | male | yes | manual_listening | 34 | 33 | 1 | 0 | 2af16b859669474972516778b864e82d126a43733ec9ceb493c5ab9b9b4f56ccf3e59b96748f9f21c82aae4b2c81d3ac7908bcae11f94ee48d9bb5a9457d3a42 | 
+040 | male | yes | declared_male_masculine | 30 | 29 | 1 | 0 | 00793e1393b444d73fa7666b488ba50efc2813e3a92dabb352bca28aba307daddc2621c608309cf5fd08d23bb38210d013c3d364d46570e523bc54629d667aa8 | 
+041 | male | yes | manual_listening | 30 | 24 | 3 | 3 | 149ba238cefc7f85d1117ab9b29cf8d72c2d1a56c3a1fd5513fc91504a1463f9b9d187032162adc1dfc7df18cf39dc77cea286ee76cab2c541c39b7697c6e1a4 | 
+042 | female | yes | declared_female_feminine | 30 | 29 | 1 | 0 | 66f67e740dfd78b4f6d0459fcf121999801287d9f90b888a44b820e18c34ba9c2b9a05a5d18486d54cc84a86e9798afc9ea43a227d6cefdeb02ebc260446cc87 | 
+043 | male | yes | declared_male_masculine | 30 | 28 | 2 | 0 | bdf1fffd4e3bfaf8eeee9ec8d7012469c757c478e3c1a85b135f6d4edf640df94f2169c5d3a807f27d7794c0ebbe74cbcec3b8458f308c836f934a5c302e0a0c | 
+044 | male | yes | declared_male_masculine | 30 | 30 | 0 | 0 | de30b444f06d01d39a343b0dcfa66e4eccc7c6e15c0205e92141a4e866648f4e2d91eded394a1c5839f7e9d7066528047b75f18e84900b4d9c1ed23958979a29 | 
+045 | male | yes | manual_listening | 30 | 30 | 0 | 0 | eedc62442fcc2da71c285ca7f5600e83b4a48b5e29b9b5b4d7f09eaada8ab3506413d8a1e0839a540d9cfd1c2466aa3c1a923d1c1880c7b94006079b3b3ffc85 | 
+046 | female | yes | declared_female_feminine | 25 | 25 | 0 | 0 | 0abb23e70adc9475ba36f2cec6cae34a064469d06fbad5bac4fe9d84732e3de50a6494083f1467f5f7927714a42e2340d5eefe3dcc3e3eb47c61e64dcf7e2ed7 | 
+047 | female | yes | declared_female_feminine | 25 | 23 | 2 | 0 | 0c7bcf5ef8fd905491d6ebba1aad24ff40a2ac5c6652d109d70497b11d5f5393683c7ea1aee76a94ce603b474345f51db6028858d0f221adc533dea751f09fc4 | 
+048 | male | yes | manual_listening | 25 | 25 | 0 | 0 | 186aec2473f6daf669381923a5c9f77d1a5a8bfe22572652d819b33a665ad4e458633dfa92851ee72ef60f605e05792976e3e00aad8bd0dfc8794b595ad421a3 | 
+049 | male | yes | manual_listening | 25 | 25 | 0 | 0 | 47e2439e9d06641880749b5e789a9f90bab5033b87b87b2e60a716d326b26aacd7f2460f81992844c72cee01f2af57604b8656f77a26e30da680e05869c2dca8 | 
+050 | male | yes | manual_listening | 25 | 24 | 1 | 0 | 52f1e41605d59e47224389c6eca9ebcf676eaca1a94902a6ca61dd65f2588fd230192160aa68d89e9d1fc88ee06841253c69e2f488783417a2298044e153183d | 
+051 | female | yes | manual_listening | 25 | 0 | 0 | 25 | 9144580c9f80550a4ebd8832075e506935e0571e5994702d903674b2f03cea978be2ef01fb95099f52d33a7e96157042ab787785b159ba12289e1b0daf405bb5 | 
+052 | male | yes | manual_listening | 23 | 4 | 0 | 19 | d1a427cda569c2ac5bf4f1e2872f0986545c3b7c5e43bd8d03cf21b5a21fcc16474c0fc2ae2e72cc2062ba235a2753c81d8629a70916e66ac61d6c8cdff9e7e3 | 
+053 | female | yes | declared_female_feminine | 20 | 19 | 1 | 0 | 1e1226cadd1d60a76173f4a45f7e30cdf7e7f8a80726a4057281004b98e69541e680b3c56c75131aed22fc8cccf43f6156e59fb28ffe495881905a06968ace44 | 
+054 | male | yes | manual_listening | 20 | 19 | 1 | 0 | 3aad6d1818c4db1bde4afba0aa336161afd8013b191766ddaea4b79d6c5f6496d3a14600c2cd6edcf5f8f661fd36a52d2c891631a8fd81ec6522e2ef5cd6d9ab | 
+055 | male | yes | declared_male_masculine | 20 | 20 | 0 | 0 | 4146a42a79630c0515a1924abcebb4db5a3273877afc49ccffbc7580986864c1381f4694eb92fa80babeee0126ee57d524170350f7d8612ddbd903ac36dc9bae | 
+056 | male | yes | declared_male_masculine | 20 | 19 | 1 | 0 | 5202ff54194cc9c9e2ccc469215b7af8aea13dc5c17d07cd9a9dbb49babe2242aa7528588c3bbedd42997b39469eb5f934fed114e1c9bd83529e55cb215f75c8 | 
+057 | male | yes | declared_male_masculine | 20 | 20 | 0 | 0 | 57f0d136f01486f2782323bd07e8767f83a7e89e85e04b880870666b1512dc4eb6774a13d80fbb3f41e591992e825bdd28a1a9f35f426ff4dcc26cae8d4feeb1 | 
+058 | male | yes | declared_male_masculine | 20 | 20 | 0 | 0 | 984f2b258b348a3165e81a4a7ad28fc127b30085347438ede896ca80a9b5a5638ba16d39a69fb9349ebf0294b048df5cd1e2c9904c2988ccc35cbe383a2163fa | 
+059 | male | yes | declared_male_masculine | 20 | 19 | 1 | 0 | af5cae927bf4eb6d7e252fa2c381530c4e8e5364c9cff939f42c7f127b9ff01786295470141042b98767d02dfc0f56c79aba4d2deb0921f5b1c4253dd5b9a884 | 
+060 | male | yes | declared_male_masculine | 19 | 19 | 0 | 0 | 845a760f6303192a8925acf1e6cc05a7caf29667f9d627a75a63e683e4a23a6379859e83ac1f54cb95db7c8956e6a82bae45b2fe3f646b9e6335192b95c8bf84 | 
+061 | male | yes | manual_listening | 19 | 17 | 2 | 0 | db2d3abd47abe2a31d7cd5a368e56ed786f9a5c3011ee32e64d105500f87bc5a4e1cfc0d5ac088db0054588142d610f59397ccb66a1575a18193eb2a2d924b48 | 
+062 | male | yes | manual_listening | 15 | 15 | 0 | 0 | 21bb3943919355cf858a8f4ec06c76234650aacd5af6536f7c0ee3715a86f52715abff967fc4a86cc599d68c6387d7b30434ea2fa6ff7d18a88b395fc7e58bf0 | 
+063 | male | yes | manual_listening | 15 | 1 | 0 | 14 | 4e4ddd6f37c223e3974eead9a17801eb4bc31443f625deb089216e36730109597853609c949a06a4ea41ca0654a50f848e12d260092287db5b8c41423c652d48 | 
+064 | male | yes | manual_listening | 15 | 14 | 1 | 0 | 644b7aaff276a6624bee463e60b8f30f425d1d7d48427f04398abab5973c8a810157c718f0f902cfc4f5228cfcb5ae34ca3da6aefe334c213610a1f024afba53 | 
+065 | male | yes | declared_male_masculine | 15 | 15 | 0 | 0 | 6462ec350021ef5c75253432edb0ad31fc94d95550ee6dae3bac99f06d454d88ad7c70a1c7439758054e861ddc0b8d3b02314fa2afd979f50d3d1e304531f79e | 
+066 | male | yes | manual_listening | 15 | 6 | 0 | 9 | 7114acf12af17bc60915ca043f9e595b5f3727e0a25767d09549c62c4e19bc23e773da5aa7a99bda79c5321f44312131943435bc39a77dc550367d6812188252 | 
+067 | male | yes | manual_listening | 15 | 14 | 1 | 0 | 96ef264364152f13029520a3076f7aad88590ab16d067b6a27f451ad141eb9de7589aa9094c37849d04aefd031f876dd2fc67c51e949ad99e84f3c334f6533ab | 
+068 | male | yes | declared_male_masculine | 15 | 15 | 0 | 0 | bf07cb840734ed1b8724f2036e932cd9fe253b07c5f842a54da6b0460dcb171c6d94b30333fa62898e50641ffb5099df2cf99edbc013560979a804387789e2ac | 
+069 | female | yes | manual_listening | 15 | 15 | 0 | 0 | d624e62ba6abd7210351bd731a648f772ea707ef210c089811312add939071ccf4b4f04e018097f8b30ca8d6e90ae792079eaf94b281c69b564147e2f31f1abc | 
+070 | male | yes | declared_male_masculine | 15 | 14 | 1 | 0 | e5e90cda986087e1ba0a895d39f508efdc7704bc8d10b21cc40d7977cfe595e077c8a41e50f25f8656c0b5de3cac0ac6b5e21325776c4033e21e411758e8fb3e | 
+071 | male | yes | manual_listening | 15 | 15 | 0 | 0 | ef7dc6e9aab4028d9b29e816133760ce61ef60a8803344c8f3eaba430bdc034c8a08dacab84b97db2416b9e91063f16d5806174e3c9864116c36a13ad9678305 | 
+072 | male | yes | manual_listening | 15 | 14 | 1 | 0 | fde666fa80bb28ab06959097acb20b0ba303c691461bc093238b3d3e0a06c51db44cd6e4e773f96041065764ad96c7df3741a3b93fdfcf0fcb80014b88714665 | 
+073 | male | yes | manual_listening | 10 | 10 | 0 | 0 | 0db59a458ecfb71283e95dba99c6dc8c8c88fe29f89d0f2fbbef1954cce0756825aa1a4702461e2ec653d73998430c9f5c9d91615bc5ad180ae4a648d59bf3e1 | 
+074 | female | yes | declared_female_feminine | 10 | 1 | 0 | 9 | 26b77674cae297c76e05c8bee9093259a6b4c06e9e7928d4d1255c5732d46a2392cf205881cad2eddaa45eba430c23e6ee2a7befaf2ff510357151dcf2a98710 | 
+075 | male | yes | declared_male_masculine | 10 | 7 | 3 | 0 | 2f1e9e2e51d321ed2f9ea32e3e10fb73a8111fbcd902086ead986f302e7470108fbb680cce411dd073ab96ec5bf0c9b3a76ff840cb6230dd890fb8ed3fed1f36 | 
+076 | male | yes | declared_male_masculine | 10 | 10 | 0 | 0 | 30ab5980150d2986be5b93f1382cfef4ba66b2ba9bf99dde3a58d846cebc9a36e7d630d66d721dae721bcbd674a6d169d1a556244a999c1a71aa2f75e3c6d795 | 
+077 | male | yes | manual_listening | 10 | 10 | 0 | 0 | 3684f717e4ebabda6c5bcaa539272d390e2a8396b7c99cc1a463cb35d25717de7fa8ba5b1d614c71385410273247349ac56e0da32ac338e57f835974e251f2ad | 
+078 | female | yes | declared_female_feminine | 10 | 10 | 0 | 0 | 3d2b4ea2e0f93220fe9bc8ee4e8cb1eaf7a88db798d7670e0c57ae821c33baa38d518f9d6940fab6f385bc5f49e8c10b6c89744d4fda20144a834ec84db7c8fc | 
+079 | male | yes | manual_listening | 10 | 10 | 0 | 0 | 4deacfd912764917a8f3fa4e23091fe44f12b7148030cfcaf6de062a9dc3b117952b16d5ec9c4e294cd2b9b8586096e7ae75bc5e77f0bcaeface9ba90ea1bb76 | 
+080 | male | yes | manual_listening | 10 | 6 | 4 | 0 | 508bb4dc349bb068efacf0f8a191037b908dca53c22c7dc5a76ba5a14f8e141b6d93b2184a98ddf1b5fa26a2e3b894e122fdb277a3a509abd6ef12ba9791f9a8 | 
+081 | male | yes | manual_listening | 10 | 10 | 0 | 0 | 56e3b964c3a8ba0ac79d8d9fac25a527a860839e98b11b5ffd6feaf6fc6d7b6b183f9ecc9f04e6b2a457aa5d3b299add9dbeefab9db6fee3b042ee59c0f4b52d | 
+082 | male | yes | declared_male_masculine | 10 | 8 | 2 | 0 | 64e817bd9032c399e1efce71c97256d856e920cd612a29bb0fb7f90b96752c38753b762cee9703bd6beb54879e45d9b17df400d41aa47f5a7b53f7c4dd3ae866 | 
+083 | male | yes | manual_listening | 10 | 9 | 1 | 0 | 84139e631e41795089372e0aa185344de52c4047fb04907eb2fe4a92bbcec8d272758bd5c71a8c9367571ce6ba8a498b43d3038478d2368554e93c8371ec05ad | 
+084 | male | yes | declared_male_masculine | 10 | 10 | 0 | 0 | 8bb871496e9537e0455cccbe70920a4c9ff85d918bf212f809807fe2eb86b747f0a065f7bd8ecfe136345dd9c6b80a02348414609f7fcae8ee606095ac8dc199 | 
+085 | female | yes | declared_female_feminine | 10 | 10 | 0 | 0 | 8e73a1ce5becc16952edf53e407874b41d8932fb88debae3ee1f0889bf3ccdd8c55ac7c68f1a8692fdd22b1c587abcbbff530d745dc7deef836922c22d97f9cf | 
+086 | male | yes | declared_male_masculine | 10 | 10 | 0 | 0 | a2f06319f0094379f5b4752d419ada455eaf85352c171de9e39e6f1b2529d4f9e587069ffe599da76b0463d5e6cd547dcde3053ef9edf9cd1bf11bc1a1125d50 | 
+087 | female | yes | manual_listening | 10 | 10 | 0 | 0 | b23edd9f12108fd6c0e743c8055fe00e1fcfa31928620d5dad797a18f9e8d814c3f4684173d8422d53421ab9aa28f96b66a568b97e19f790f692a4659d9e1c98 | 
+088 | male | yes | manual_listening | 10 | 10 | 0 | 0 | b57fd884ef2a370c19d1035e5af8fd6da17cd8ee19a40cdce0f7be2c9ae90e5bfde3f749ce1fcdd2633d13de4165ef906a8ed39cf2c4a6527fa1c916b425c183 | 
+089 | female | yes | manual_listening | 10 | 10 | 0 | 0 | bd222f0af6c650c89ea64cd68d72325a3b0de6cfd7681f8d0fb814a65ca1cad1ff42d001bf62fb83c2e382ea86d6ab3ab105755afd4927c944da2d9254c30d3d | 
+090 | female | yes | manual_listening | 10 | 10 | 0 | 0 | bdc69f27161a93285aafbdc97b49ac11a992d7321a37f3571e71c2b7f1a5746b393d97e5e07d7e5746f8ef115eec9ec677d86ec9ac21e5a23938f7cae2260953 | 
+091 | male | yes | manual_listening | 10 | 6 | 1 | 3 | d9d440b67844546e29843c8acc53d22d98a56d05e0fd78e744c4b53ca14503b4d5cc49b603ccfe4856acab0bcd22893551158193f41300528d7add344923789c | 
+092 | male | yes | manual_listening | 10 | 8 | 2 | 0 | db3f70adee20d425bb59a7de70de86894383490c35afe2db8176e3ca34708cdd648487f128a0561a6408c34e102fa608dd9e2bc8b4c83c97b9f05b3a07415009 | 
+093 | male | yes | declared_male_masculine | 10 | 10 | 0 | 0 | f736ca38eabf2a3b5690c9c1a32584986bbfcd936f535a97f773282f1e990f26521f045e5989470676db98f922d9779e91f7b05aee42cc59efa6fe82b642c683 | 
+094 | male | yes | manual_listening | 9 | 5 | 3 | 1 | 036a0e8929078be6d6230ef3f8a183add574ce7570d5770859a1f1e7a48845e8be28ccf4889ba17774605e502331790db49d090e2a7699c40aa36dff8ca94f47 | 
+095 | female | yes | manual_listening | 8 | 7 | 1 | 0 | c3156f5508c7986eeec9a346a4efbd2feb228afc465bf1f12ffa20242c0c9b9054477285e13908e3d8e25b12c879416fccb56c966b91f679d4745e1c2d833a3b | 
+096 | male | yes | declared_male_masculine | 6 | 5 | 1 | 0 | d45154a70950b67182ea80e3845b9f8b6b8ca10826b50b6b1315453bc7168e2a9f1d3ba9cca3defb52b2ea70221ffdeba8039ba64c00811fd74f8e343ee54a23 | 
+097 | male | yes | manual_listening | 5 | 3 | 2 | 0 | 0892fd55256818a3c4380487376bc4e1fb5f80dae0c4840aabda40861a299ab614176faa2266da5005d0b860aa9faf2d7f16ddbaaa90b3896f0199e71b8e4058 | 
+098 | male | yes | manual_listening | 5 | 4 | 1 | 0 | 09219b8964b0be9cbd25743743d18172cff62de6264bfbadcf6bab34c77ee5b7b71b9dfa81376501cf1216fe28b66a162d6029f7860e2897e327a05519a039e6 | 
+099 | male | yes | manual_listening | 5 | 5 | 0 | 0 | 0d98f04dd262970c506bf7b14f0ebabf618ee395977286f39353acb8810deb6cd40cc62c0fe1d1d736f3cc8180bcff6a4aec04a18f513f4cd65a1e6b405408cb | 
+100 | male | yes | manual_listening | 5 | 4 | 0 | 1 | 0db345b48753c1d5c62c2f6435d07e7b0f6635e39e024f3bda8ba4549eb76ee11ab16763462648ef7e6c54d34be0e4ecdacf5856fa7520c0ebf25d7eca766fdd | 
+101 | male | yes | manual_listening | 5 | 1 | 4 | 0 | 0f9f668ac2dbf4c64682a8f802d3b00d6813fe62c37ded37be8363f3ffaf25571b9e32121a1d993e05bcbf1660ec6a732fc7033f31ff8d2052ee32df1deb8f6a | 
+102 | female | yes | manual_listening | 5 | 5 | 0 | 0 | 0ff413673f12268a0863d7f2b57eb2e4adbceaa6e3c900a20e23dd4a2fd8c705034aaebd5639451e12e7baebec21e1b7376f939de07b24a2d60a84c2a4624d8c | 
+103 | male | yes | manual_listening | 5 | 5 | 0 | 0 | 24bf27c097eb8a592312b3d6be28f10fc12357fd4389e66cb5d5447e283f42e40fb80b90bd0649e8f850003f1bdfa281900efd43dc9c867ca4d4785529813870 | 
+104 | male | yes | manual_listening | 5 | 5 | 0 | 0 | 25fcdb7914954bc2b838ef4047f9a476df665b6a85fe1b23066b574b1e3fc4d1172c57f252c9e87090ee06df2fb8cc554c86d403b5b85ae7e121b0a82aee18e7 | 
+105 | female | yes | manual_listening | 5 | 4 | 1 | 0 | 26fc545031e09ce7288f1f1edb78dcd7b211fce56ba434c80aa0754cd7c8e61700b285a9507933eed25e0dc8bdacfa76583d52614c9227c59ffda965e0d1db64 | 
+106 | male | yes | declared_male_masculine | 5 | 4 | 1 | 0 | 28a70c5c98e80118d73639a5bf3524128ca14d30ddaa4652e4a8a0b78db221db28eb2ab8913f560b20a4c27e6c64f77fbcf5e09c9c5bc783376403580c1946f0 | 
+107 | female | yes | manual_listening | 5 | 5 | 0 | 0 | 298c1a0b817de3295709be90b39163e57ac96ab9c73d1ad4e46698076dc54defc75c460256f66755978aeff4d035675ff81ebd8cb4b707598f0b0318f957a6e5 | 
+108 | male | yes | manual_listening | 5 | 4 | 1 | 0 | 30d1d315839cec01b32edbacc9fff1bead07175c90023fd42c3a9536dda82ea82055aa2eb77846fee204ec3e7d02a0350aa902b07a8710617c6384b2f393e68d | 
+109 | female | yes | manual_listening | 5 | 5 | 0 | 0 | 35ca7ce92eeff1134a2a24d3dd05f9e0781491d0b1daca5ef2d575c89bf73665a118238437f12f1ef3a4ebbac97efd49e034ee63c88fba24fb09cc3dc90b3fdd | 
+110 | male | yes | manual_listening | 5 | 0 | 0 | 5 | 3a3ccf751978a3c578adeaea22c256a6e74713ba62a6a23132961af39acffc05a1e758c261b670e126f8f40234b50c14657ecd0637919d39205f8964b15cd826 | 
+111 | male | yes | manual_listening | 5 | 5 | 0 | 0 | 42a667bb049f8d43984053641eb8b08bc4f837620998e96be03f43336ec9b5d1ffe7ef9f1bd6235e7359ecaffc94589536a7e1868cba30af1c191d5d8fafc2e5 | 
+112 | male | yes | manual_listening | 5 | 5 | 0 | 0 | 4a829cf63b7c4f79caaec26def64c963d350785730d27a741783c1d5fc54b63ae2ae7fc1089f27b5d0f33d60255caf5fe4e7386b968b79c8ef27fd84e7d4d100 | 
+113 | male | yes | manual_listening | 5 | 3 | 2 | 0 | 4c1f095e99d9287a77123354bdf303170a489d41818de91178ff41c6588f609be111433e406f0e729a81c434589d608dea9bbbf3a27e26f48ad6ec7a94bf54d6 | 
+114 | male | yes | manual_listening | 5 | 2 | 0 | 3 | 4c7c196d5dc5168857ee8adfc2d1bb1f0a47211326ae26a68d3ff786912d0e903738cf94f4dddbc9036eaa2bb0d55a5b1a7b54e76debba626f9d3b161591706c | 
+115 | male | yes | manual_listening | 5 | 4 | 0 | 1 | 4e56f0bc33f2f754aa848319b35ce6faa14458e3ec2da893052e730ac0290333af103e1a986c1f09b23a64d577c7308a810d5b8b26413e3751ec03cc2902a7fa | 
+116 | male | yes | manual_listening | 5 | 5 | 0 | 0 | 4eccb5ababe7823156b5f5b1acf4643f742365fb2734a7156df0cf5dc5a50c4a0ee99bc9240778bf78d779a6c03003e83bad5d232ab2ce7344c34977f824de46 | 
+117 | male | yes | manual_listening | 5 | 5 | 0 | 0 | 501546f55a43974407ff4c4fd696d62c9fc4a8618d440a7c3e678b0eba52c1ad519bd8c072934dffd4b3e5393f1639f0af714728a707122346843afa0647ba07 | 
+118 | female | yes | manual_listening | 5 | 4 | 1 | 0 | 5080033f9e64a8252de4341de1f9632e873d132e38fec3bdc7b2b79489b77224dcd0f72ba5d02bfe6017fc79acfbc5ac56520f4183616143e3b0a75c6b46072e | 
+119 | male | yes | manual_listening | 5 | 5 | 0 | 0 | 52944ebfd6951627be31182b480511f86788d24a86b68c750b258fd1ee4bf5db869fccc802001ccb47c1114ad5d53077d223b3b9facb8bc41e807ac5d7339f63 | 
+120 | female | yes | manual_listening | 5 | 5 | 0 | 0 | 5667c9bddcefec1ad44ddfed8c16a3236fa00458f254e1f24579e6b515db465edb3c290008c616a1d71ebc3fdcccfc2a8e673697548c605b4cd4d37812708832 | 
+121 | male | yes | manual_listening | 5 | 0 | 0 | 5 | 5b929e5f2e9d601e9c94235de2591f014299c9ad440c1ef67a34c34ab05abe95b80b4a98533a75be87d59ea486264ba962576dab5b53a8bcfed3ea2c63f48b66 | 
+122 | male | yes | manual_listening | 5 | 5 | 0 | 0 | 5d50033c024be34e87e8f10463c9fafed912ebe5b647d8c43d691780ee8f491d76e578d2aa13aba202c7eb9949dc8c74e6d5ead7bf402cea5cffb48eb46b0413 | 
+123 | female | yes | manual_listening | 5 | 4 | 0 | 1 | 5e21caa201c434468bcba37a9e39f4120db5ebe2040cd8c46af42f7aef4bd3e28807b6b350f281899c576eef1583ec2b71f700eb725c2d4cb25dcbd929a33a86 | 
+124 | male | yes | manual_listening | 5 | 4 | 1 | 0 | 615ed0a922a6c69bf3432504212abe5548bb70681552618cac34dd7b03fe516b67bb1498f2fd552b7e484d579b4da33265db73b7799d50b6e421e58dafdb9e9c | 
+125 | male | yes | manual_listening | 5 | 1 | 0 | 4 | 628e778ab151ef090db57fc0c49c6d8bde43e7b88af5765ebb94d2c25df4aaed1c66729cb75de2ee2bf18f6462428c3a43502626613e14b583d69d9f5b30f1b5 | 
+126 | male | yes | manual_listening | 5 | 0 | 0 | 5 | 66e8bd09e9ba3432387adc37d9d577356ee648d33e1b18ca8a05b7caf4e08c7480e77927ea9db4e0deb057a8b65cdc1cfbfa7e822b2416a5c624bf344f0f0a48 | 
+127 | male | yes | manual_listening | 5 | 5 | 0 | 0 | 68e30a44b95541708fc0cc09c9090b88a8087e62109c597b2e6a50a2c79ee8d00c47cf89c21271dc6a60b27b8e11a05fdd436104447fc6a4e305178745742fb5 | 
+128 | male | yes | manual_listening | 5 | 4 | 1 | 0 | 6f2d77ec8cdc3946173c145de9781f7fc60ad4d0c5562e49b2dd75b9a2f43cec0d33b8e552cd0ed61c2fdb092e746a05a916560eae81b02c909cc870870bb4cf | 
+129 | male | yes | manual_listening | 5 | 5 | 0 | 0 | 741e1eac5f8433c8be0d6e49e037728404c4c03fef713cecd327a5ce8126f03c4be4416830626fb1e3dd1448de0901e8650e01b81cac971b42164d4ad082f62e | 
+130 | male | yes | manual_listening | 5 | 5 | 0 | 0 | 7854dda89569a2b175249aae8279247b161ff582733e29d8de9bab5426ce1c09c7a8705cdc1456cf3d355b602d4688581338c3f3fa7da4b8f7876527661fef66 | 
+131 | male | yes | manual_listening | 5 | 0 | 0 | 5 | 79f1c199b99a3e322ead8bb1ed586b39cc615cf6e20ce44ba8095fe5f8c2a458cb38815d772d4466520afd98bcc30006fb0ece50ccca72f8a03ec175d0fcccb9 | 
+132 | male | yes | manual_listening | 5 | 0 | 5 | 0 | 7cdaf74753e080af1853d1bcd3759e9b3123d32a5c5a7d1a924f143f011650c6c65948183f652fc7381d5cee29e44101ca72f78b4b478d4c7e6871ffb33b5580 | 
+133 | male | yes | manual_listening | 5 | 5 | 0 | 0 | 80e3d4f2617b496f658715922f7741d1666e7298aee0c29570b44bb0c2da0b82adaa2114be96d21da42ad1498dcb0355d9044c006036c63d02743d9575507cd3 | 
+134 | male | yes | manual_listening | 5 | 0 | 0 | 5 | 80e4900ec8fe552e335307f65c1b881dc7f7ad9d227f5290c513ec9de2219558f4b9b83a3b0c4029d7901093269104988ec5f2dbb4ce1cbc2e70c43b7548776b | 
+135 | male | yes | declared_male_masculine | 5 | 5 | 0 | 0 | 8565aa2c0f685a99fdd3236b259816cdefc4d55579e19e1e755dea9990b302529f62c297012d2d8407acaa4e730c490dac7561b8e661be687344765c0d379da5 | 
+136 | female | yes | manual_listening | 5 | 3 | 2 | 0 | 8757bbc20169b73e04198a9fe341b45e139ff77624e1863ac6f4744ae49154a59a294cc98b829f88121d39052c1394af6d2ee420f927ac1e7ec07964753bbe7b | 
+137 | male | yes | manual_listening | 5 | 5 | 0 | 0 | 897f55b876245f42656f8122c75fd119d9b46af64a29a166244388b781d2e55a4b50d33719e6e1de533d0cc296654de91f4d472911eb05f114ec5093c12b40f7 | 
+138 | male | yes | declared_male_masculine | 5 | 3 | 2 | 0 | 8bbadcc5d804c202701422135eb09413813ae1547663c7c6e60d50b60814762b38d54a148aa6853b2093208719871b56372be85913e59f4790920148d28f1594 | 
+139 | female | yes | manual_listening | 5 | 5 | 0 | 0 | 8cdd6ff9eaf96a42db656a546e092c20ce3cb614941341e3bb0b2137bc44e3368ba374524bd233c69ebff96fbd0e0a295004de248ef5cd4a19546365d6b6fbed | 
+140 | male | yes | manual_listening | 5 | 5 | 0 | 0 | 8d3c7d4cc2cf4f1628e17ba70896d5e069b2205fd769571661a91149df67fda9034de09b9a5014b1a1b3249403e39c7b2496c43090560c81cbf271ebc5e2348c | 
+141 | male | yes | manual_listening | 5 | 3 | 2 | 0 | 8d62c8156207af8d28573ee765fe2a63fde12567aa0892a373bc378c2f8348ac1902eb1096394c650714918c2b889d44a3e76232c96429e6721aafca09216978 | 
+142 | male | yes | manual_listening | 5 | 5 | 0 | 0 | 98630cd62526336dd2444721808cee518e6901833cc84a08baa5408ffa9d8538ef4609ea4d82edd72825eb2937a20637ac0573ca303d6a36055db317fd91d976 | 
+143 | male | yes | manual_listening | 5 | 4 | 1 | 0 | 9bb486a7efb8ed1be933d0f2f982bd24a14901eb5d7a41425d02591e887f1bbbe28fdf0cec6f4060a1626a3710f846440ff1e3cae7a7e381431ec51e9f433d88 | 
+144 | female | yes | manual_listening | 5 | 5 | 0 | 0 | a033abe9fb2da66912951e935ecf530dda9e2a61ecc4771675fbd37e19c7c11d4d189dbc99788eeea4b3aead613438ed81598f75dee6f39b69497bc1db403593 | 
+145 | male | yes | manual_listening | 5 | 5 | 0 | 0 | a03c69f35d8900016bee33df8389e02ffdbaf7345fa80155f4b0a048fdb3cd8d437d8769543d321083f65d264f1d10d018c2058977b7dae1ef1c7c57b52c1352 | 
+146 | male | yes | manual_listening | 5 | 5 | 0 | 0 | a0e07be5b8af1ba6e02e7c2543f3b8a756ae5d0f0c795e98452c0ad114f7ea1c778bf883fc2d28d22c6a32f49495c716064e9e2c121168d6c0de0e82cacf6d94 | 
+147 | male | yes | manual_listening | 5 | 5 | 0 | 0 | a27c7c7cff1600b9a246f827165a35602ab67fa856eaa16c0ed97272e0acad0d94d99581eab300f70163f670a4289a9b28806c4c5dc9a5abb97f36c44d379865 | 
+148 | male | yes | manual_listening | 5 | 5 | 0 | 0 | a2b12a17862632897253dde9a9e501b38918205183c8059aaf17fe40895179ebbdcbe2955e982d402384a9b07f0a12d0be97326db8db038a5e66666e07ef57d5 | 
+149 | male | yes | manual_listening | 5 | 3 | 2 | 0 | a438db3003c64bee5f1a2ed871e1e87e5bde2073d58db524ec41068b0a04c9ddcf88ec9c90f963d48f0c214e0f22ba4996ad4e189bf6a1804db140205a53dec4 | 
+150 | male | yes | manual_listening | 5 | 5 | 0 | 0 | a9bf30144f0cda36f5b81ec3b2f8cafd24447172fdf3546c8459df96a91535442ce4a68d83e367b0f272ae1c4c94cb8867ba48120a9b1b4ece52432b21105f38 | 
+151 | male | yes | manual_listening | 5 | 5 | 0 | 0 | abc83391c75f216a1acd09c52498a76df9300912ebf20e83851ceb6eebcf663b99c422b405a70f277ecef39bf04d8926ead2d43af8540e78342b6f2056d48835 | 
+152 | male | yes | manual_listening | 5 | 5 | 0 | 0 | b048433a0ab24ee1041122dbcc338d1809bbaea537c53faeb1243abbaeda4b7108e6b655d048c001074125af9b6fc70fd1b77a5e6b5d2ef24761c35735da956a | 
+153 | male | yes | manual_listening | 5 | 0 | 0 | 5 | b10055756f6d0736089aacedddc6988eb8af968cdff102f4ec819d60c700cdbe2daac0b6ba2ab3c1e911b67600cf22d6c2544a4c40d83c0fefa59c8f8f86ffca | 
+154 | male | yes | declared_male_masculine | 5 | 5 | 0 | 0 | b132a101e2e45e7694a014f8ce55b0525db985647d5833c3a42906b81b25fa71cc65bf6d46fb2d39d3e6fd109d85bb5209930a28827f87a0e133da95ede788af | 
+155 | male | yes | manual_listening | 5 | 5 | 0 | 0 | b54279b9ef3bef8cf3c3e5c1d4717b0ebb61ef0b41c1f23664ec100165b024d553f92f459419a015cf8fff19c69c1e16627466db54fb26c4b295d32b7f4755cd | 
+156 | male | yes | manual_listening | 5 | 2 | 0 | 3 | b85fea5170493896b788360e6850087ed1712480443dde35f8808377d533a5c59f64c8e458a952bb78facd51f918f6518e5bf19c466253c210bfafd24f3138da | 
+157 | female | yes | declared_female_feminine | 5 | 5 | 0 | 0 | bd72d42b44bdc0cde731bf94f0adf0c3c095f5a2bb54ffdb5e31f76916a394921490600e18872032b9db8c23a400521bda6d95c02263e6e995543642036adf44 | 
+158 | female | yes | manual_listening | 5 | 5 | 0 | 0 | c367d8f503117dad89ef9caa393f7ecb3cef1515a5d6acb64817c26288ac2721a81b767b79d118525cfb1145a2c4c89566ecea3d27e48c0863c1cbce9bd2b180 | 
+159 | male | yes | manual_listening | 5 | 1 | 0 | 4 | c371a1803b629d9a7f9b2801ca69d42a92c129df22b70a0773d6d3752d716a27a83b173d0a57081d751b137c32a558c64d9a7ca2532e8a1027c8e36395b07e7a | 
+160 | female | yes | manual_listening | 5 | 0 | 0 | 5 | c7de9ce473834989763c3b89fa2ba2f597640924d941627e0d5517549608add210e4b51a18c0c5a4d0a3920b3d000bfe2ed45fbc36b839adee01f8c651ffafb4 | 
+161 | female | yes | manual_listening | 5 | 4 | 0 | 1 | c8f0368c2c05b24681731cf6b610a8a99cd23c81657f3a3f6cd73728ce2915520a0e3aa0643fb8387fa0d01f4596be45878dd376766539dde5ff2f2a2a3f49f1 | 
+162 | male | yes | manual_listening | 5 | 5 | 0 | 0 | cd1287b6a9158c381c04f6bff1dffacf2fc1426a22af95457c49619903b2066231da5155fb07e2fc22fb77e3caafa2c57f33d411f74a81e0a858240519b276ca | 
+163 | male | yes | manual_listening | 5 | 5 | 0 | 0 | cd3dff260da3ee5abc6eb43bf8deddfe26cc1bab7f50628e65ef5f3822b169fc04e15ccd6c6ff5b753cb8376cedbfc76d1afd0745db70a5478da553873dee6df | 
+164 | female | yes | manual_listening | 5 | 1 | 0 | 4 | db9eeb26b34841ed37365a1e92f39b83b58bf8ca9b52420d3deba94a17400ef75d998ce9a7f02ffcb5db19ada2805042cbd956818c68c86cbfb4f1ddb9d6a0a3 | 
+165 | male | yes | manual_listening | 5 | 5 | 0 | 0 | dd42432018870b3c38adafcb9a26167a36ffd3460688cbb5627fefcb9cbc548788e29e5b8a67185b90b8f81f69dfdc49907ac9c75ae699dd10f5505bb23e23b3 | 
+166 | male | yes | manual_listening | 5 | 4 | 0 | 1 | de0f0eec822176a0d2920d662d3eb1dd54c434872ed42eca7016ae89a7ab4214117fc0c0cf47cbe5438afd10739e03a8c89a8b261dfbc9002208720d1f0313dd | 
+167 | male | yes | manual_listening | 5 | 5 | 0 | 0 | e02bec4f9bdd4d9cba23740900b281e784a8456b254424a6c02b80de1cfa3ccd7221a52bb32af3cad9787878f94c43dd811b0d462cf57f9b67e01e6ed5e29904 | 
+168 | male | yes | manual_listening | 5 | 5 | 0 | 0 | e15159feef45f036e8b13d6f941d621cd9f38f9fd8953c443fbf717fa5bf9d2a6dd1cded380ea3b7c1f00d3de0c47250bfe6cb0e763bf646370f8313c46f090c | 
+169 | male | yes | manual_listening | 5 | 5 | 0 | 0 | e1e48bacbd1565faa6ae4b623d3e3b2e0dfd6685b4387b95e6e46f5f67a7ebc02aabc88a4d4b8a012f94f5e3ad33e9b5837ded7ff099d2f90c6a1baf9aebd0d3 | 
+170 | male | yes | manual_listening | 5 | 5 | 0 | 0 | e3d121bf5650a497d0aa87d425a166f45ef0eb3dedc957b96266e6d2f89ca5fdc0ebc7a5181116128a7cccb978123390265f66e9cbbef699bab8862185b9a93e | 
+171 | female | yes | manual_listening | 5 | 0 | 0 | 5 | e4532b5b49d064c01bbb53ca9b35cea0b528122192f815e6ad5f3b0120aadd7e3a70d1c67d86b9750800ed8943c174436ccd0f46c1e90bb7a0be5af472ff0a9c | 
+172 | male | yes | manual_listening | 5 | 5 | 0 | 0 | e4c781dbde2ca244c2a40eb460d7aa98f20a445d20b6368853b3f6d429a6598bc4e7389011926a82a237cce3b80b5ca5f58dc6a83eef75dc7657e073ea2198b7 | 
+173 | male | yes | manual_listening | 5 | 5 | 0 | 0 | e5223e096fda65712e82004d8f5e03fda1ff2391d3814fe985df8a6e15ece25d57d67540f0e1ab023e0dbcc185344212fef29109d2b69d507d27fb9e4d40fbb5 | 
+174 | male | yes | manual_listening | 5 | 5 | 0 | 0 | e9cda8c38f601860ca83367ddd375b9e9921aaaf960480b21557df7428b934d703e968962fa99a92dbb4f05cf3c13fb58b4b52233ff6cebde79b5196c7d15118 | 
+175 | no_audio | no | manual_no_audio | 5 | 0 | 5 | 0 | ea657e7a534c7a7a5ebf66716e79d335bf927631ce7d48e52fbc5756a526535de377cb0fdb8765c670dd97be827018cbbb8ffb38e13355bfff0d78b6420ae531 | izbaciti: korisnik oznacio da se zvuk ne cuje
+176 | male | yes | declared_male_masculine | 5 | 5 | 0 | 0 | ecc6864ba50fed037d846bd8f432c82fe6f8a4a368b74081f0b181fb505254cc0618d2c86ab8fde527219f9aa6d36e4285525530642c91d2b37edb841341b151 | 
+177 | male | yes | manual_listening | 5 | 0 | 0 | 5 | f0b3be7eb68876eae77529e12a760eafe86da15dba8949f1836ab5c345b4bd16a4c477a6d88e172626b555c65f584b2f6324fd41e0551910d9a6f4c105217023 | 
+178 | male | yes | manual_listening | 5 | 0 | 0 | 5 | f5230cc796ea1c9289af210dd118591521838f137fa85807bf73e1b7735fe455dbb18f0f81273ef6c29fe50d7f8c26c527794a9bb4ca1395b21b95a21a5017b4 | 
+179 | female | yes | declared_female_feminine | 5 | 5 | 0 | 0 | f6ae84b65db2b9331935cb6f7142ee35ae0e721aa9a671efe32679b481a78c131ac70e6ad7eb0d5c46d6d12c852e30b48b0fabec41a3817c97c942116e0780b3 | 
+180 | male | yes | manual_listening | 5 | 1 | 4 | 0 | f6ed69a2167d70fa3e2f60fafa706bf8b5fb5b0edb1d3c10f2b749c9254d406a4a5f88b41de8e373f614e42ea2fe0c43b49892f99121209794d829589f1686e5 | 
+181 | male | yes | manual_listening | 5 | 5 | 0 | 0 | fe271e7573875182ae3254eae562f84b6687695d37833c91ea6fe431589b78b69b300274c97ef267b154b08ba06a71d66fbfa477508417f1ae48ec418f6d1d6f | 
+182 | female | yes | manual_listening | 4 | 4 | 0 | 0 | 2dd37d33d7d5ff7510cb1d4b64925e46d20f646dbe6f81cf80fad5497db01b598c41316578dc12968f17e3bdcaa11a4994e41d41d844a58c4c8467ebc7b6f80d | 
+183 | male | yes | manual_listening | 4 | 4 | 0 | 0 | c7cb6ae7dc6172efce192e183eba5e687ae33fd0560c09f055bcaacd7f6b964b1501436ceb779c8196090631ed25d8bcf711f9a5f3ed27c030ff8353ab1284fa | 
+184 | male | yes | manual_listening | 2 | 2 | 0 | 0 | 2d58fc9c2fa8c930ac0542e0b5e3812389045e509cf7730706d32093371e0395b97ce353c462cd3e802c455761896e62e9d1bd1f18ce3d819027886024a50479 | 
+185 | male | yes | manual_listening | 2 | 2 | 0 | 0 | d008334ee67fd3ef8530cf89fa10b93e9b9f221d6daaeb7d2e10c22d34059fd7c0a8c4232e1042a020a4f01bd05601e6cce3d3657393d71ad3ef969240b4b642 | 
