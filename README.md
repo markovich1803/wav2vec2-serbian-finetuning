@@ -50,8 +50,6 @@ wav2vec2-serbian-asr/
 │   ├── train_adapt.py
 │   └── utils_text.py
 ├── results/
-├── reports/
-└── presentation/
 ```
 
 ## Pokretanje
