@@ -1,0 +1,19 @@
+{
+  "source_cv_data_dir": "C:\\Users\\marko\\Downloads\\1781711917792-cv-corpus-26.0-2026-06-12-sr\\cv-corpus-26.0-2026-06-12",
+  "clips_dir": "C:\\Users\\marko\\Downloads\\1781711917792-cv-corpus-26.0-2026-06-12-sr\\cv-corpus-26.0-2026-06-12\\sr\\clips",
+  "speaker_map_csv": "C:\\Users\\marko\\OneDrive\\Documents\\ipos projekat\\info_dataset\\mapa_govornika_pol_ceo_cv_sr_FINAL.csv",
+  "selected_speakers": 30,
+  "selected_male": 15,
+  "selected_female": 15,
+  "train_clips": 5083,
+  "dev_clips": 606,
+  "test_clips": 782,
+  "train_speakers": 68,
+  "dev_speakers": 17,
+  "test_speakers": 30,
+  "min_clips": 5,
+  "max_speaker_clips": 300,
+  "max_test_clips_per_speaker": 40,
+  "dev_ratio": 0.1,
+  "seed": 42
+}

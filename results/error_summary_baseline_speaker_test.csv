@@ -1,0 +1,4 @@
+error_type,examples,avg_wer,avg_cer,substitutions,deletions,insertions
+tacno_posle_normalizacije,445,0.0,0.0,0,0,0
+velika_mala_slova,334,0.5565452428476381,0.172227436116682,490,184,26
+zamene,3,1.3333333333333333,0.24074074074074073,3,0,1

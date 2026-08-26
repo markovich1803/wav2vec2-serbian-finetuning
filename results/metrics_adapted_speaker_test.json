@@ -1,0 +1,9 @@
+{
+  "model_name": "results/adapted_model",
+  "split": "test",
+  "samples": 782,
+  "wer": 0.15829297820823243,
+  "cer": 0.038777482483691714,
+  "predictions_csv": "C:\\Users\\marko\\OneDrive\\Documents\\ipos projekat\\results\\predictions_adapted_speaker_test.csv",
+  "error_analysis_csv": "C:\\Users\\marko\\OneDrive\\Documents\\ipos projekat\\results\\error_analysis_adapted_speaker_test.csv"
+}

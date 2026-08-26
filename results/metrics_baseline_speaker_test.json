@@ -1,0 +1,9 @@
+{
+  "model_name": "facebook/mms-1b-all",
+  "split": "test",
+  "samples": 782,
+  "wer": 0.21307506053268765,
+  "cer": 0.05230732060884272,
+  "predictions_csv": "C:\\Users\\marko\\OneDrive\\Documents\\ipos projekat\\results\\predictions_baseline_speaker_test.csv",
+  "error_analysis_csv": "C:\\Users\\marko\\OneDrive\\Documents\\ipos projekat\\results\\error_analysis_baseline_speaker_test.csv"
+}
